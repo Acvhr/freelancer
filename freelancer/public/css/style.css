@@ -1,0 +1,327 @@
+@import url("https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap");
+* {
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 10px;
+  scroll-behavior: smooth;
+  font-family: "open sans" sans-serif;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  max-width: 1600px;
+}
+
+img {
+  width: 100%;
+}
+
+.contanier-header .navbar .menu li:last-child:hover, .contanier-header .navbar .menu li:nth-child(3):hover, .contanier-header .navbar .menu li:nth-child(2):hover {
+  border-bottom: 0.2rem solid #d3d9ed;
+  transition: 0.3s;
+}
+
+.contanier-header {
+  background-image: url(../img/bg.jpeg);
+  height: 100vh;
+  width: 100%;
+  background-position: left;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+.contanier-header {
+  display: grid;
+}
+.contanier-header .navbar {
+  position: relative;
+  padding: 1.5rem 1rem;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  width: 100%;
+  height: 130px;
+  background-color: none;
+}
+.contanier-header .navbar .icon-navbar {
+  justify-self: center;
+}
+.contanier-header .navbar .icon-navbar img {
+  width: 100px;
+}
+.contanier-header .navbar .menu {
+  padding: 0.5rem 3rem;
+  justify-self: center;
+  align-self: center;
+}
+.contanier-header .navbar .menu ul {
+  display: flex;
+}
+.contanier-header .navbar .menu li {
+  list-style-type: none;
+  padding: 0.8rem 0.3rem;
+  margin-left: 1.8rem;
+}
+.contanier-header .navbar .menu li:first-child {
+  border-bottom: 0.2rem solid #959ce8;
+}
+.contanier-header .navbar .menu a {
+  font-size: 2rem;
+  color: white;
+  padding: 0.7rem 1rem;
+  text-decoration: none;
+}
+.contanier-header .header-content {
+  align-self: center;
+  text-align: center;
+}
+.contanier-header .header-content h1 {
+  display: flex;
+  flex-direction: column;
+  margin: 4rem 4rem;
+  font-size: 5.5rem;
+  font-weight: bold;
+  color: white;
+}
+.contanier-header .header-content button {
+  padding: 1.7rem 3rem;
+  background-color: white;
+  border: none;
+  transition: 0.7s;
+  transition-timing-function: linear;
+}
+.contanier-header .header-content button:hover {
+  background-color: #120918;
+}
+.contanier-header .header-content button:hover a {
+  color: white;
+}
+.contanier-header .header-content a {
+  font-size: 2rem;
+  color: black;
+  padding: 0.7rem 1rem;
+  text-decoration: none;
+}
+
+.introduction {
+  display: grid;
+  margin: 7rem 3rem;
+  padding: 2rem 5rem;
+}
+.introduction h2 {
+  display: flex;
+  justify-self: center;
+  font-size: 3.6rem;
+  text-transform: uppercase;
+}
+.introduction .bb {
+  justify-self: center;
+  height: 1rem;
+  width: 5rem;
+  padding: 0rem 1rem;
+  color: #ef6d6d;
+  border-bottom: 2px solid;
+  margin-bottom: 4rem;
+}
+.introduction p {
+  font-size: 2rem;
+  margin: 1.5rem 7rem 5rem 7rem;
+  letter-spacing: 0.1rem;
+  line-height: 3rem;
+  font-weight: bold;
+  text-align: center;
+}
+.introduction .cards {
+  padding: 2rem 0.1rem;
+  margin-top: 5rem;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+}
+.introduction .card {
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+}
+.introduction .card h3 {
+  font-size: 2.4rem;
+}
+.introduction .card p {
+  font-size: 1.8rem;
+  text-align: center;
+}
+.introduction i {
+  color: #ef6d6d;
+  font-size: 4.5rem;
+}
+
+.profile {
+  display: grid;
+}
+.profile h2 {
+  display: flex;
+  justify-self: center;
+  font-size: 3.6rem;
+  text-transform: uppercase;
+}
+.profile .bb {
+  justify-self: center;
+  height: 1rem;
+  width: 5rem;
+  padding: 0rem 1rem;
+  color: #ef6d6d;
+  border-bottom: 2px solid;
+  margin-bottom: 2rem;
+}
+.profile p {
+  text-align: center;
+  font-size: 2rem;
+  margin: 1.5rem 7rem 5rem 7rem;
+  letter-spacing: 0.1rem;
+  word-spacing: 0.6rem;
+  line-height: 3rem;
+  font-weight: bold;
+}
+.profile .items {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  margin-top: 2.1rem;
+  margin-bottom: 2.1rem;
+}
+.profile .item {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.profile .item:nth-child(2), .profile .item:last-child {
+  background-color: #ccc;
+}
+.profile .item* {
+  margin-bottom: 1.1rem;
+}
+.profile .item .icon {
+  font-size: 2.1rem;
+  list-style-type: none;
+  padding: 0.8rem 0.3rem;
+  text-align: center;
+}
+.profile .item .tittle {
+  list-style-type: none;
+  padding: 0.8rem 0.3rem;
+  font-size: 2.5rem;
+  text-align: center;
+}
+.profile .item .number {
+  text-align: center;
+  list-style-type: none;
+  padding: 0.8rem 0.3rem;
+  font-size: 3cqb;
+}
+
+.workinprojects {
+  padding: 2rem 1rem;
+}
+.workinprojects h2 {
+  display: flex;
+  justify-self: center;
+  font-size: 3.6rem;
+  text-transform: uppercase;
+  margin-top: 1.5rem;
+}
+.workinprojects .bb {
+  justify-self: center;
+  height: 1rem;
+  width: 5rem;
+  padding: 0rem 1rem;
+  color: #ef6d6d;
+  border-bottom: 2px solid;
+  margin-bottom: 2rem;
+}
+.workinprojects p {
+  text-align: center;
+  font-size: 2rem;
+  margin: 1.5rem 7rem 6rem 7rem;
+  letter-spacing: 0.1rem;
+  word-spacing: 0.6rem;
+  line-height: 3rem;
+  font-weight: bold;
+}
+.workinprojects .card-item {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  margin: 3rem 4rem;
+}
+.workinprojects .card-item .card-items {
+  margin: 0 1rem;
+  justify-items: center;
+  align-content: center;
+}
+.workinprojects .card-item .card-items .item-icons {
+  position: relative;
+  display: flex;
+  padding: 5rem 5rem;
+  margin-bottom: 1.5rem;
+  background-color: #333;
+  border-radius: 50%;
+  margin-top: 0;
+}
+.workinprojects .card-item .card-items .item-icons:hover {
+  transition: background-color 0.4s ease-in;
+  background-color: #ef6d6d;
+}
+.workinprojects .card-item .card-items .item-icons:hover .process__step {
+  background-color: #333;
+  transition: 0.4s linear;
+}
+.workinprojects .card-item .card-items .item-icons i {
+  justify-content: center;
+  align-items: center;
+  color: white;
+}
+.workinprojects .card-item .card-items .item-icons i .process__step {
+  position: absolute;
+  top: 0;
+  right: 0;
+  padding: 0.5rem 1rem;
+  background-color: #ef6d6d;
+  border-radius: 50%;
+}
+.workinprojects .card-item .card-items h3 {
+  font-size: 2.3rem;
+  margin: 0.5rem 0;
+}
+.workinprojects .card-item .card-items p {
+  text-align: center;
+  font-size: 1.7rem;
+}
+
+.main-footer {
+  display: flex;
+  justify-content: space-between;
+  background-color: #333;
+  color: white;
+  padding: 2rem 4rem;
+}
+.main-footer p {
+  font-size: 1.9rem;
+  margin-left: 5rem;
+}
+.main-footer .social {
+  padding: 0 2.5rem;
+}
+.main-footer .social i {
+  padding: 1rem 1rem;
+  border-radius: 50%;
+  font-size: 2.2rem;
+  border: 2px solid white;
+  color: white;
+  margin-left: 1rem;
+  transition: 0.5s linear;
+}
+.main-footer .social i:hover {
+  background-color: #ef6d6d;
+}
+
+/*# sourceMappingURL=style.css.map */
